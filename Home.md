@@ -23,7 +23,12 @@ Michelangelo: A criação de Adão. Capela Sistina
 escola artística: Renascimento
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/200px-Sandro_Botticelli_083.jpg)
+
 ano de nascimento: 1445
 ano de falecimento: 1510 
 
+Pinturas:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Botticelli-primavera.jpg/300px-Botticelli-primavera.jpg)
+A Primavera.
 
