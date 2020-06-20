@@ -30,5 +30,10 @@ ano de falecimento: 1510
 Pinturas:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Botticelli-primavera.jpg/300px-Botticelli-primavera.jpg)
+
 A Primavera.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Botticcelli%2C_Sandro_-_The_Punishment_of_Korah_and_the_Stoning_of_Moses_and_Aaron_-_1481-82.jpg/286px-Botticcelli%2C_Sandro_-_The_Punishment_of_Korah_and_the_Stoning_of_Moses_and_Aaron_-_1481-82.jpg)
+
+O Castigo dos Rebeldes
 
