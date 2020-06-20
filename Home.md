@@ -6,6 +6,7 @@ escola artística: Renascimento
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG/270px-Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG)
 
 ano de nascimento: 1475
+
 ano de falecimento: 1564
 
 Pintura:
@@ -25,6 +26,7 @@ escola artística: Renascimento
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/200px-Sandro_Botticelli_083.jpg)
 
 ano de nascimento: 1445
+
 ano de falecimento: 1510 
 
 Pinturas:
@@ -44,6 +46,7 @@ escola artística: Renascimento
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/The_Portrait_of_Verrocchio.jpg/200px-The_Portrait_of_Verrocchio.jpg)
 
 ano de nascimento: 1435
+
 ano de falecimento: 1488
 
 Pinturas:
@@ -55,6 +58,7 @@ Pinturas:
 escola artística: Renascimento
 
 ano de nascimento: 1267
+
 ano de falecimento: 1337
 
 Pinturas:
